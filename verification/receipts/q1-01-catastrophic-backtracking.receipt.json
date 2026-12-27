@@ -1,0 +1,121 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "5784a75d6bbd5975da317e17d870de65743d1922adea3b47b8390bae8bf8b7af",
+    "stateRoot": "sha256-0710daf9c7c199c84a588892bf540c8c417b3ebe05be099f61c6b08022e31e82"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_9c48c3ec09e04f1cbb825580",
+    "createdAt": "2026-12-27T18:46:28.314Z",
+    "imageId": "skills",
+    "byteSha256": "5784a75d6bbd5975da317e17d870de65743d1922adea3b47b8390bae8bf8b7af",
+    "stateRoot": "sha256-0710daf9c7c199c84a588892bf540c8c417b3ebe05be099f61c6b08022e31e82",
+    "query": "nested quantifiers catastrophic backtracking",
+    "match": "all",
+    "hitCount": 2,
+    "durationMs": 47,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0710daf9c7c199c84a588892bf540c8c417b3ebe05be099f61c6b08022e31e82",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "nested",
+              "phrase": false
+            },
+            {
+              "text": "quantifiers",
+              "phrase": false
+            },
+            {
+              "text": "catastrophic",
+              "phrase": false
+            },
+            {
+              "text": "backtracking",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-b11b561948841da5f2614efaa14f9a24922dff2bb66c537af8573af6f151fb18",
+      "hits": [
+        {
+          "objectId": "sha256-66a0a1c60832fa2bda42ebd933b8867ff1da524f022075da082cc647013c476a",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b67d0f1d3e5715f4627cd03896fce61408d2234d228b246db907ce09373461e7",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-2c54095c5382b0be84bd8e1ec6c838395a2ba78989dfba140bf9ac66f3c96989"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0710daf9c7c199c84a588892bf540c8c417b3ebe05be099f61c6b08022e31e82",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-b11b561948841da5f2614efaa14f9a24922dff2bb66c537af8573af6f151fb18",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-66a0a1c60832fa2bda42ebd933b8867ff1da524f022075da082cc647013c476a",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b67d0f1d3e5715f4627cd03896fce61408d2234d228b246db907ce09373461e7",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-b90a4d03ebabadb4af9e6534b3d642b6a43eb82b93d490b1d56e4c2f68e8c6cd"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-66a0a1c60832fa2bda42ebd933b8867ff1da524f022075da082cc647013c476a",
+        "start": 0,
+        "end": 1488
+      },
+      {
+        "objectId": "sha256-b67d0f1d3e5715f4627cd03896fce61408d2234d228b246db907ce09373461e7",
+        "start": 0,
+        "end": 655
+      }
+    ]
+  }
+}

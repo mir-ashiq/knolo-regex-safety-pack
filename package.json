@@ -1,0 +1,23 @@
+{
+  "name": "knolo-regex-safety-pack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Regular-expression safety rules for autonomous agents: a pinned Apache-2.0 Knolo Knowledge Pack with verified receipts.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node verify.mjs",
+    "replay": "node replay.mjs",
+    "record": "node replay.mjs --record",
+    "test": "node --test test/content.test.mjs"
+  },
+  "devDependencies": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.6"
+  }
+}
